@@ -1,0 +1,8 @@
+{
+  "name": "lumina-angel-creation",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node -e \"require('fs').mkdirSync('dist',{recursive:true}); for (const f of ['index.html','styles.css','script.js','_headers']) require('fs').copyFileSync(f,'dist/'+f); require('fs').cpSync('assets','dist/assets',{recursive:true});\""
+  }
+}
